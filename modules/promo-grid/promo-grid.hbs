@@ -1,0 +1,15 @@
+<section class="promo-grid container">
+  <div class="promo-grid__row">
+    {{#each items}}
+      <article class="promo-card">
+        <img class="promo-card__img" src="{{image}}" alt="{{alt}}" />
+        <div class="promo-card__content">
+          {{#if eyebrow}}<p class="promo-card__eyebrow">{{eyebrow}}</p>{{/if}}
+          {{#if title}}<h2 class="promo-card__title">{{title}}</h2>{{/if}}
+          {{#if caption}}<p class="promo-card__caption">{{caption}}</p>{{/if}}
+          {{#if cta}}<a class="link" href="{{cta}}">Shop now</a>{{/if}}
+        </div>
+      </article>
+    {{/each}}
+  </div>
+</section>

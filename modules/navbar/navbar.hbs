@@ -1,0 +1,102 @@
+<header class="nav">
+  <button class="nav__menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-mobile">
+    <span class="nav__menu-icon"></span>
+  </button>
+
+  <!-- Mobile Nav -->
+  <div class="nav__mobile" id="nav-mobile">
+    <div class="nav__mobile-header">
+      <a class="nav__logo" href="{{logo.url}}">{{logo.text}}</a>
+      <button class="nav__close" aria-label="Close menu">✕</button>
+    </div>
+
+    <!-- Mobile Search -->
+    <div class="nav__mobile-search">
+      <form role="search" aria-label="Site search">
+        <label class="sr-only" for="q-mobile">Search</label>
+        <input id="q-mobile" name="q" type="search" placeholder="Search" />
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+    </div>
+
+    <!-- Mobile Categories -->
+    <nav class="nav__mobile-categories" aria-label="Primary">
+      <ul>
+        {{#each categories}}
+          <li><a href="{{url}}">{{label}}</a></li>
+        {{/each}}
+      </ul>
+    </nav>
+
+    <!-- Mobile Utility Links -->
+    <nav class="nav__mobile-utility" aria-label="Utility">
+      <ul>
+        {{#each utilityLinks}}
+          <li><a href="{{url}}">{{label}}</a></li>
+        {{/each}}
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Desktop Utility bar -->
+  <div class="nav__utility">
+    <div class="container nav__utility-row">
+      <nav aria-label="Utility">
+        <ul class="nav__list nav__list--utility">
+          {{#each utilityLinks}}
+            <li><a href="{{url}}">{{label}}</a></li>
+          {{/each}}
+        </ul>
+      </nav>
+      <div class="nav__locale">
+        {{#if country}}
+          <span class="nav__flag" aria-hidden="true">🇬🇧</span>
+          <span class="sr-only">{{country}}</span>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+
+  <!-- Brand + Search + Icons -->
+  <div class="nav__brandbar">
+    <div class="container nav__brandbar-row">
+      <a class="nav__logo" href="{{logo.url}}">{{logo.text}}</a>
+
+      <form class="nav__search" role="search" aria-label="Site search">
+        <label class="sr-only" for="q">Search</label>
+        <input id="q" name="q" type="search" placeholder="Search" />
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <ul class="nav__icons">
+        <li><a href="#" aria-label="Account">👤</a></li>
+        <li><a href="#" aria-label="Wishlist">♡</a></li>
+        <li><a href="#" aria-label="Bag/Cart">🛍️</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Category bar -->
+  <div class="nav__cats">
+    <div class="container">
+      <nav aria-label="Primary">
+        <ul class="nav__list nav__list--cats">
+          {{#each categories}}
+            <li><a href="{{url}}">{{label}}</a></li>
+          {{/each}}
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Promo strip -->
+  {{#if promo}}
+  <div class="nav__promo">
+    <div class="container nav__promo-row">
+      <span>{{promo.left}}</span>
+      <span class="nav__promo-dot" aria-hidden="true">•</span>
+      <a href="{{promo.rightUrl}}">{{promo.right}}</a>
+    </div>
+  </div>
+  {{/if}}
+</header>

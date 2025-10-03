@@ -1,0 +1,20 @@
+@use '../../styles/tokens' as *;
+
+.offer-banner {
+  background: $accent;
+  color: $light;
+  padding: 32px 0;
+  margin: 24px 0;
+  
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  
+  &__text {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 700;
+  }
+}

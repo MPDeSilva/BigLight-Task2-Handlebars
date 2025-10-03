@@ -1,0 +1,56 @@
+@use 'tokens' as *;
+
+@use '../modules/navbar/navbar';
+@use '../modules/hero/hero';
+@use '../modules/promo-grid/promo-grid';
+@use '../modules/offer-banner/offer-banner';
+@use '../modules/product-grid/product-grid';
+@use '../modules/blocks/product-card';
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: $brand;
+  color: $light;
+  border-radius: $radius;
+  box-shadow: $shadow;
+
+  &--light {
+    background: $light;
+    color: $brand;
+    border: 1px solid $brand;
+  }
+
+  &--ghost {
+    background: transparent;
+    border: 1px solid $brand;
+    color: $brand;
+  }
+}
+
+.link {
+  color: $brand;
+  text-decoration: underline;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

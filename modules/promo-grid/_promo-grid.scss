@@ -1,0 +1,38 @@
+@use '../../styles/tokens' as *;
+
+.promo-grid {
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 2rem 0;
+    
+    @media (min-width: $bp-md) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.promo-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: $radius;
+  background: $light;
+  box-shadow: $shadow;
+  
+  &__img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  &__content {
+    padding: 12px;
+  }
+  
+  &__title {
+    font-size: 1.1rem;
+    margin: .25rem 0;
+  }
+}
