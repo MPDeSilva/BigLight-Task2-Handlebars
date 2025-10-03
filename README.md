@@ -28,9 +28,12 @@ Edit `data/landing-page.json` to add/remove/reorder modules. Re-run `npm run bui
 - **Agility**: last-minute content edits = update JSON and rebuild.
 
 ## Notes
-- Images are placeholder Unsplash URLs. Swap with client assets as needed.
+- Images are placeholder URLs. Swap with client assets as needed.
 - Keep modules small and reusable. To add a new module, create a folder in `/modules/<name>` with a `<name>.hbs` and optional SCSS.
 - Disclose where AI helped (e.g., planning the structure).
+
+## AI Use
+I used AI to help fix some bugs with the Build.js file and Watch.js File and help with stylings and few template codes
 
 ## Next steps (if extended)
 Validation for required fields, a small web UI for non-technical input, and CI/CD (GitHub Actions → Vercel/Cloudflare) to publish.
